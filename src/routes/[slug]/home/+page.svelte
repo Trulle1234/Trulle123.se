@@ -90,12 +90,12 @@
                 <img src="/freddie.png" alt="Freddie">
             </a>
 
-            <a href="https://aregus.me/" target="_blank">
-                <img src="/areg.gif" alt="Areg">
-            </a>
-
             <a href="https://v1c.rocks/" target="_blank">
                 <img src="/vic.png" alt="Vic">
+            </a>
+
+            <a href="https://aregus.me/" target="_blank">
+                <img src="/areg.gif" alt="Areg">
             </a>
 
             <a href="https://ingo.au/" target="_blank">
