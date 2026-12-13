@@ -77,13 +77,13 @@
                 <em>{copied ? localize(home, "copied", slug) : localize(home, "copy", slug)}</em>
                 <br>
                 <img src="/88x31.png" alt="Trulle123"/>
-            </button>          
+            </button>
             
             <br>
             <br>
 
-            <a href="https://v1c.rocks/" target="_blank">
-                <img src="/vic.png" alt="Vic">
+            <a href="https://alex.johnson7.co.uk/" target="_blank">
+                <img src="/freeformwave.gif" alt="Alex">
             </a>
 
             <a href="https://freddieyershon.co.uk/" target="_blank">
@@ -94,15 +94,15 @@
                 <img src="/areg.gif" alt="Areg">
             </a>
 
+            <a href="https://v1c.rocks/" target="_blank">
+                <img src="/vic.png" alt="Vic">
+            </a>
+
             <a href="https://ingo.au/" target="_blank">
-                <img src="/ingo.png" alt="Ingo Wolf">
+                <img src="/ingo.png" alt="Ingo">
             </a>
 
-            <a href="https://aregus.me/" target="_blank">
-                <img src="/codingcorner.png" alt="Kyle Codingcorner">
-            </a>
-
-            <a href="https://www.codingcorner.dev/" target="_blank">
+            <a href="https://hackclub.com/" target="_blank">
                 <img src="/hackclub.png" alt="Hack Club">
             </a>
 
