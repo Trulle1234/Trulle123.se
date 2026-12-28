@@ -89,6 +89,10 @@
             <a href="https://freddieyershon.co.uk/" target="_blank">
                 <img src="/freddie.png" alt="Freddie">
             </a>
+        
+            <a href="https://jacob.navaratne.uk/" target="_blank">
+                <img src="/jacob.png" alt="Jacob">
+            </a>
 
             <a href="https://v1c.rocks/" target="_blank">
                 <img src="/vic.png" alt="Vic">
@@ -125,7 +129,6 @@
             <a href="https://www.affinity.studio/" target="_blank">
                 <img src="/affinity.png" alt="Affinity Now!">
             </a>
-            <img src="/html.gif" alt="Learn HTML">
 
             <a href="https://code.visualstudio.com/" target="_blank">
                 <img src="/vscode.png" alt="Made with VS Code">
