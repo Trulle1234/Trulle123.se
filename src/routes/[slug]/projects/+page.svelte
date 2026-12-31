@@ -11,12 +11,14 @@
     let pathname = $derived(page.url.pathname ?? "/en/home");
 
     let projectList = $derived([
-        ["https://github.com/Trulle1234/Darkroom", "/darkroom.webp", "Darkroom", localize(projects, "darkroom-desc", slug)],
         ["https://github.com/Trulle1234/Markleft", "/markleft.webp", "Markleft", localize(projects, "markleft-desc", slug)],
-        ["https://github.com/Trulle1234/SnowyCircuit", "/snowy-circuit.webp", "Snowy Circuit", localize(projects, "snowy-circuit-desc", slug)],
-        ["https://github.com/Trulle1234/basisk", "/basisk.webp", "BASISK", localize(projects, "basisk-desc", slug)],
+        ["https://github.com/Trulle1234/Crackly", "/crackly.webp", "Crackly", localize(projects, "crackly-desc", slug)],
+        ["https://github.com/Trulle1234/Godot-terminal", "/gd-terminal.webp", "Godot terminal", localize(projects, "gd-terminal-desc", slug)],
         ["https://github.com/Trulle1234/Trulle123.se", "/trulle123se.webp", "Trulle123.se", localize(projects, "trulle123.se-desc", slug)],
-        ["https://github.com/Trulle1234/anthem-discs-fabric", "/anthem-discs.webp", "Anthem Discs", localize(projects, "anthem-discs-desc", slug)],
+        ["https://github.com/Trulle1234/SnowyCircuit", "/snowy-circuit.webp", "Snowy Circuit", localize(projects, "snowy-circuit-desc", slug)],
+        ["https://github.com/Trulle1234/Godot-browser", "/gd-browser.webp", "Godot browser", localize(projects, "gd-browser-desc", slug)],
+        ["https://github.com/Trulle1234/basisk", "/basisk.webp", "BASISK", localize(projects, "basisk-desc", slug)],
+        
     ])
 </script>
 
