@@ -13,7 +13,7 @@ export const pageLinks: Map<string, Array<string>> = new Map([
 
 export const redirect: Map<string, Array<string>> = new Map([
     ["header", ["Trulle123.se", "Trulle123.se"]],
-    ["text", ["Redirecting to", "Omdirigerar till"]],
+    ["header-tagline", ["Redirecting to", "Omdirigerar till"]],
 ]);
 
 export const home: Map<string, Array<string>> = new Map([
